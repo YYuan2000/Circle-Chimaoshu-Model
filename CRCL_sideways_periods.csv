@@ -1,2 +1,2 @@
-﻿start_date,end_date,duration,min_price,max_price,anchor,range_pct
-2026-01-20,2026-01-28,7,69.96,72.84,71.6742857142857,0.040181774695049174
+﻿start_date,end_date,duration,min_price,max_price,anchor,range_pct,trend_ratio,sign_changes,center_crosses,end_signed_deviation,max_abs_deviation,window_volatility,return_volatility
+2026-01-20,2026-01-28,7,69.96,72.84,71.6742857142857,0.040181774695049174,0.04861111111111115,1,2,0.016264051662281974,0.0239177230327672,0.0140568208909349,0.019241485205024424
